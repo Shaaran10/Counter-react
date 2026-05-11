@@ -15,15 +15,19 @@ function App() {
   const reset = () => setCount(0);
 
   return (
-    <div className='sha'>
+    <div class='sha'>
       <h1>Counter: {count}</h1>
+      <br />
+      <br />
       <section>
         <button class='new' onClick={increment}>+ Increment</button>
-        
+
       </section>
+    
       <section>
         <button class='new' onClick={reset} >Reset</button>
       </section>
+      
       <section>
         <button class='new' onClick={decrement}>- Decrement</button>
       </section>
